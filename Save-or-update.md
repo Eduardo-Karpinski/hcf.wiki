@@ -8,7 +8,7 @@ public static void main(String[] args) {
 		
 	// updating the registry
 	MyEntity entity2 = new MyEntity();
-	entity2.setId(1L);
+	entity2.setId(1L); // update entity when primary key is populated 
 	entity2.setText("HCF is best");
 	new HCFConnection<>(MyEntity.class).save(entity2);
 		
