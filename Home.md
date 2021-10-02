@@ -6,6 +6,8 @@ HCF was created to facilitate database actions using hibernate.
 > Persistence
 * [Save or update](https://github.com/Eduardo-Karpinski/hcf/wiki/Save-or-update)
 * [Delete](https://github.com/Eduardo-Karpinski/hcf/wiki/Delete)
+* [Massive update](https://github.com/Eduardo-Karpinski/hcf/wiki/Massive-update)
+* [Massive delete](https://github.com/Eduardo-Karpinski/hcf/wiki/Massive-delete)
 > Utilities
 * [Get all records](https://github.com/Eduardo-Karpinski/hcf/wiki/Get-all-records)
 * [Get by id](https://github.com/Eduardo-Karpinski/hcf/wiki/Get-by-id)
