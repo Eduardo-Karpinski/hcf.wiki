@@ -14,6 +14,9 @@ HCF was created to facilitate database actions using hibernate.
 * [Get first or last](https://github.com/Eduardo-Karpinski/hcf/wiki/Get-first-or-last)
 * [Total records](https://github.com/Eduardo-Karpinski/hcf/wiki/Total-records)
 * [Native query](https://github.com/Eduardo-Karpinski/hcf/wiki/Native-query)
+* [Get relations](https://github.com/Eduardo-Karpinski/hcf/wiki/Get-relations)
+* [Get by inverted relation](https://github.com/Eduardo-Karpinski/hcf/wiki/Get-by-inverted-relation)
+* [Bring addition](https://github.com/Eduardo-Karpinski/hcf/wiki/Bring-addition)
 > To search
 * [Search method](https://github.com/Eduardo-Karpinski/hcf/wiki/Search-method)
 
