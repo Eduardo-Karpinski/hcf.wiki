@@ -14,10 +14,10 @@ public static void main(String[] args) {
 
 	// with GROUPBY parameter
 	List<Object[]> result = new HCFConnection<>(Sale.class).bringAddition(
-			Arrays.asList(new HCFOrder(true, "country", 200, 0), new HCFOrder(true, "orderDate", null, null)),
-			Arrays.asList("totalCost", "totalProfit"),
-			"country", null, HCFParameter.GROUPBY, HCFOperator.NONE,
-			"orderDate", null, HCFParameter.GROUPBY, HCFOperator.NONE);
+		Arrays.asList(new HCFOrder(true, "country", 200, 0), new HCFOrder(true, "orderDate", null, null)),
+		Arrays.asList("totalCost", "totalProfit"),
+		"country", null, HCFParameter.GROUPBY, HCFOperator.NONE,
+		"orderDate", null, HCFParameter.GROUPBY, HCFOperator.NONE);
 
 	for (Object[] value : result) {
 		// print country, orderDate, total cost of country and total profit country
