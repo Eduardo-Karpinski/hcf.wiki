@@ -1,6 +1,7 @@
 ```
 public static void main(String[] args) {
-        // for one value
+
+	// for one value
 	List<Object[]> result1 = new HCFConnection<>(Sale.class).bringAddition(null, Arrays.asList("totalCost"));
 	System.out.println(result1);
 
@@ -21,4 +22,6 @@ public static void main(String[] args) {
 		// print country, orderDate, total cost of country and total profit country
 		System.out.println(value[0] + " - " + value[1] + " - " + value[2] + " - " + value[3]);
 	}
+
+}
 ```
